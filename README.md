@@ -31,11 +31,11 @@ Trained on an RTX 4060 Laptop GPU (PyTorch 2.11, CUDA 12.8).
 
 | Training curves | Confusion matrix (B1) |
 |---|---|
-| ![curves](figures/egriler.png) | ![cm](figures/confusion_matrix.png) |
+| ![curves](figures/training_curves.png) | ![cm](figures/confusion_matrix.png) |
 
 Most confident mistakes (B1):
 
-![mistakes](figures/en_emin_16_yanlis.png)
+![mistakes](figures/most_confident_mistakes.png)
 
 ## Run
 
@@ -45,5 +45,3 @@ jupyter notebook mnist_vgg16.ipynb
 ```
 
 Run the cells top to bottom. MNIST is downloaded automatically to `data/`. Model weights (`*.pt`) are created during training and are not stored in the repo.
-
-Code comments are in Turkish.
